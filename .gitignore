@@ -1,0 +1,15 @@
+# CAMPA datasets and experiments
+example_data/
+example_experiments/
+
+# Python environments
+.venv/
+.venv-arm/
+__pycache__/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
